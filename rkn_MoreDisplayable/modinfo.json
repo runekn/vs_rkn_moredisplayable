@@ -1,0 +1,14 @@
+{
+    "$schema": "https://moddbcdn.vintagestory.at/schema/modinfo.latest.json",
+    "type": "Code",
+    "modid": "rknmoredisplayable",
+    "name": "More Displayable Items",
+    "authors": [
+        "Runekn"
+    ],
+    "description": "Add the 'displayable' attribute to more vanilla items so that they can be used with cabinets and Salty's Immersive Chests.",
+    "version": "0.1.0",
+    "dependencies": {
+        "game": "1.22.3"
+    }
+}

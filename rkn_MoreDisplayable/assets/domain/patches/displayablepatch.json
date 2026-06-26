@@ -1,0 +1,86 @@
+[
+    { "file": "game:itemtypes/resource/seeds", "op": "addmerge", "path": "/attributes", "value": {"displayable": {
+            "shelf": {
+                "size": { "width": 3, "height": 5, "length": 2 },
+                "transform": {
+                    "origin": { "x": 0.5, "y": 0, "z": 0.5 },
+                    "scale": 0.5
+                }
+            }
+        }}
+    },
+    { "file": "game:itemtypes/resource/feather", "op": "addmerge", "path": "/attributes", "value": {"displayable": {
+            "shelf": {
+                "size": { "width": 8, "height": 0.5, "length": 2 },
+                "transform": {
+                    "origin": { "x": 0.5, "y": 0, "z": 0.5 },
+                    "scale": 0.8
+                }
+            }
+        }}
+    },
+    { "file": "game:itemtypes/resource/rope", "op": "addmerge", "path": "/attributes", "value": {"displayable": {
+            "shelf": {
+                "size": { "width": 9, "height": 2, "length": 9 },
+                "transform": {
+                    "origin": { "x": 0.5, "y": 0, "z": 0.5 },
+                    "scale": 1
+                }
+            }
+        }}
+    },
+    { "file": "game:itemtypes/tuningcylinder", "op": "addmerge", "path": "/attributes", "value": {"displayable": {
+            "shelf": {
+                "size": { "width": 3.5, "height": 7.5, "length": 3.5 },
+                "transform": {
+                    "origin": { "x": 0.5, "y": 0, "z": 0.5 },
+                    "scale": 0.9
+                }
+            }
+        }}
+    },
+    { "file": "game:itemtypes/tool/arrow", "op": "addmerge", "path": "/attributes", "value": {"displayable": {
+            "shelf": {
+                "size": { "width": 12, "height": 1.5, "length": 1.5 },
+                "transform": {
+                    "origin": { "x": 0.5, "y": 0, "z": 0.5 },
+                    "scale": 0.5
+                }
+            }
+        }}
+    },
+    { "file": "game:itemtypes/resource/catttailroot", "op": "addmerge", "path": "/attributes", "value": {"displayable": {
+            "shelf": {
+                "size": { "width": 12, "height": 2.5, "length": 3 },
+                "transform": {
+                    "translation": { "x": 0.3, "y": 0, "z": 0.3 },
+                    "rotation": { "x": -90, "y": 0, "z": 56 },
+                    "origin": { "x": 0.5, "y": 0.1, "z": 0.5 },
+                    "scale": 0.8
+                }
+            }
+        }}
+    },
+    { "file": "game:itemtypes/resource/tuleroot", "op": "addmerge", "path": "/attributes", "value": {"displayable": {
+            "shelf": {
+                "size": { "width": 10, "height": 1, "length": 5 },
+                "transform": {
+                    "origin": { "x": 0.5, "y": 0, "z": 0.5 },
+                    "scale": 1
+                }
+            }
+        }}
+    },
+    { "file": "game:itemtypes/resource/papyrusroot", "op": "addmerge", "path": "/attributes", "value": {"displayable": {
+            "shelf": {
+                "size": { "width": 12, "height": 2.5, "length": 2.5 },
+                "transform": {
+                    "translation": { "x": 0.5, "y": 0, "z": 0 },
+                    "rotation": { "x": -90, "y": 0, "z": 89 },
+                    "origin": { "x": 0.5, "y": 0.1, "z": 0.5 },
+                    "scale": 0.9
+                }
+            }
+        }}
+    }
+]
